@@ -61,3 +61,9 @@
 #*.PDF   diff=astextplain
 #*.rtf   diff=astextplain
 #*.RTF   diff=astextplain
+
+# GitHub dil istatistikleri: tema ve kütüphane dosyalarını hesaba katma
+**/wwwroot/** linguist-vendored
+**/Scripts/** linguist-vendored
+**/Content/** linguist-vendored
+**/AdminLTE-*/** linguist-vendored
